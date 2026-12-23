@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "optimizer",
+  "version": "${version}",
+  "name": "Optimizer",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.optimizer.OptimizerClient"] },
+  "mixins": ["optimizer.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
